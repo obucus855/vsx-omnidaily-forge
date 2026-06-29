@@ -1,0 +1,43 @@
+cat > .gitignore << 'EOF'
+
+# dependencies (absolute junk weight)
+node_modules/
+
+# build outputs
+dist/
+tsc/
+build/
+out/
+
+# release artifacts (your main obesity source)
+release/
+
+# logs
+*.log
+
+# env secrets
+.env
+.env.*
+
+# archives
+*.tgz
+
+# OS junk
+.DS_Store
+
+# IDE noise
+.vscode/
+.idea/
+
+EOF
+
+# local junk
+backup/
+bootstrap.sh
+
+# package manager drift (pick npm OR yarn, not both)
+yarn.lock
+
+# accidental tarballs / package dumps
+vsx-omnidaily-forge@*
+

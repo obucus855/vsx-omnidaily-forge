@@ -1,0 +1,23 @@
+{
+ "compilerOptions":{
+  "target":"ES2022",
+  "module":"NodeNext",
+  "moduleResolution":"NodeNext",
+  "strict":true,
+  "outDir":"dist",
+  "rootDir":".",
+  "skipLibCheck":true
+ },
+ "include":[
+  "apps",
+  "core",
+  "modules",
+  "ai-agent",
+  "vsx.killteam.omniforge"
+ ],
+ "exclude":[
+  "node_modules",
+  "dist",
+  "release"
+ ]
+}
